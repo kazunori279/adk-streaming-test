@@ -1,9 +1,9 @@
 # ADK Bidirectional Streaming Test Report
 
 ## Test Summary
-- **Test Date**: 2026-11-20 06:02:01
+- **Test Date**: 2026-11-25 07:22:00
 - **Test Type**: COMBINED (Text + Voice)
-- **Google ADK Version**: 2.15.0
+- **Google ADK Version**: 2.15.1
 - **Total Tests**: 14
 - **Passed Tests**: 14
 - **Failed Tests**: 0
@@ -66,21 +66,21 @@
 
 ### Google AI Studio
 
-**gemini-2.5-flash-native-audio-preview-09-2025**: "the current time in Tokyo Japan is 3 0 pm on Friday November 20th 2026"
+**gemini-2.5-flash-native-audio-preview-09-2025**: "the current time in Tokyo Japan is 4:20 p.m."
 
-**gemini-2.5-flash-native-audio-preview-12-2025**: "the current time in Tokyo Japan is 3 p.m."
+**gemini-2.5-flash-native-audio-preview-12-2025**: "the current time in Tokyo Japan is 4:20 p.m."
 
-**gemini-3.1-flash-live-preview**: "the current time in Tokyo Japan is 300 p.m."
+**gemini-3.1-flash-live-preview**: "the current time in Tokyo Japan is 413 a.m. on Wednesday November 25th 2026 the operate on Japan Standard time which is UTC + 09"
 
-**gemini-3.8-live**: "it is currently 301 p.m. in Tokyo Japan"
+**gemini-3.8-live**: "the current time in Tokyo Japan is 4:21 p.m."
 
-**gemini-3.8-live-extended-thinking**: "the current time in Tokyo Japan is 301 p.m."
+**gemini-3.8-live-extended-thinking**: "the current time in Tokyo Japan is 4:21 a.m. on Wednesday November 25th 2026"
 
 ### Gemini Enterprise
 
-**gemini-live-2.5-flash-native-audio**: "it is 301 p.m. in Tokyo Japan"
+**gemini-live-2.5-flash-native-audio**: "the current time in Tokyo Japan is 421 p.m."
 
-**gemini-3.8-live**: "it is currently 301 p.m. in Tokyo Japan"
+**gemini-3.8-live**: "the current time in Tokyo Japan is 4:21 p.m."
 
 ## Test Methodology
 
@@ -117,7 +117,7 @@
 - Transcribes response using Google Cloud Speech-to-Text for validation
 
 ## Environment Information
-- **ADK Version**: 2.15.0
+- **ADK Version**: 2.15.1
 - **Python Dependencies**: google-adk, google-cloud-speech, pyaudio, pydub, python-dotenv (managed with uv)
 - **Audio Configuration**: Input 16kHz, Output 24kHz, PCM, Mono
 - **SSL Configuration**: Automatically configured using certifi
