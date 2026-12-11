@@ -29,6 +29,9 @@ jobs:
         uses: astral-sh/setup-uv@v10.2.0
         with:
           python-version: '3.11'
+          # Most runs skip the tests (no new ADK release), so nothing gets cached and
+          # the post-job cache save fails the run. Caching saves little on a twice-daily job.
+          enable-cache: false
 
       - name: Install system dependencies
         run: |
