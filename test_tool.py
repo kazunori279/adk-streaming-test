@@ -364,6 +364,8 @@ class ADKStreamingTester:
             # Send trailing silence so voice activity detection sees the end of speech
             silence_pcm = b"\x00" * (Config.INPUT_RATE * 2 * Config.TRAILING_SILENCE_SECONDS)
             await self._send_audio_chunks(silence_pcm, live_request_queue, "silence")
+            if hasattr(live_request_queue, "send_audio_stream_end"):
+                live_request_queue.send_audio_stream_end()
             
             # Collect audio response
             audio_response, text_response = await self._collect_audio_response(live_events)
