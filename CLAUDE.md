@@ -166,7 +166,7 @@ Centralized configuration management:
 - `gemini-2.5-flash-native-audio-preview-12-2025`: Native audio model (December 2025 version)
 - `gemini-3.1-flash-live-preview`: Gemini 3.1 Flash Live (legacy preview)
 - `gemini-3.8-live`: Gemini 3.8 Live (stable)
-- `gemini-3.8-live-extended-thinking`: Gemini 3.8 Live with background reasoning (stable)
+- `gemini-3.8-live-extended-thinking`, `gemini-4-live`: Gemini 3.8 Live with background reasoning (stable)
 
 #### Gemini Enterprise
 
