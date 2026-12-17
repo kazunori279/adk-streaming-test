@@ -1,20 +1,20 @@
 # ADK Bidirectional Streaming Test Report
 
 ## Test Summary
-- **Test Date**: 2026-12-11 05:27:01
+- **Test Date**: 2026-12-17 04:56:29
 - **Test Type**: COMBINED (Text + Voice)
-- **Google ADK Version**: 2.16.1
-- **Total Tests**: 14
-- **Passed Tests**: 14
+- **Google ADK Version**: 2.17.0
+- **Total Tests**: 16
+- **Passed Tests**: 16
 - **Failed Tests**: 0
 - **Success Rate**: 100.0%
 
 ### Test Type Breakdown
-- **Text Tests**: 7/7 passed (100.0%)
-- **Voice Tests**: 7/7 passed (100.0%)
+- **Text Tests**: 8/8 passed (100.0%)
+- **Voice Tests**: 8/8 passed (100.0%)
 
 ### Retry Statistics
-- **Tests requiring retries**: 0/14
+- **Tests requiring retries**: 0/16
 - **Total retry attempts**: 0
 
 ## Environment Configuration
@@ -50,6 +50,10 @@
   - Text (audio transcript): ✅ PASS
   - Voice: ✅ PASS
 
+**gemini-4-live**:
+  - Text (audio transcript): ✅ PASS
+  - Voice: ✅ PASS
+
 
 ### Gemini Enterprise
 
@@ -66,21 +70,23 @@
 
 ### Google AI Studio
 
-**gemini-2.5-flash-native-audio-preview-09-2025**: "the current time in Tokyo Japan is 2:25 p.m."
+**gemini-2.5-flash-native-audio-preview-09-2025**: "the current time in Tokyo Japan is 1:54 p.m."
 
-**gemini-2.5-flash-native-audio-preview-12-2025**: "the current time in Tokyo Japan is 2:25 p.m."
+**gemini-2.5-flash-native-audio-preview-12-2025**: "the current time in Tokyo Japan is 1:54 p.m. Asia SL Tokyo time zone"
 
-**gemini-3.1-flash-live-preview**: "their current time in Tokyo Japan is 2:25 p.m."
+**gemini-3.1-flash-live-preview**: "the current time in Tokyo Japan is 9:24 a.m. is there anything else I can help you with"
 
-**gemini-3.8-live**: "the current time in Tokyo Japan is 2:26 p.m."
+**gemini-3.8-live**: "it's currently 1:55 p.m. in Tokyo Japan"
 
-**gemini-3.8-live-extended-thinking**: "the current time in Tokyo Japan is 2:26 p.m."
+**gemini-3.8-live-extended-thinking**: "the current time in Tokyo Japan is 1:55 p.m."
+
+**gemini-4-live**: "based on the current time in UTC the time in Tokyo Japan is 1:55 p.m."
 
 ### Gemini Enterprise
 
-**gemini-live-2.5-flash-native-audio**: "it's currently 2:26 p.m. in Tokyo Japan"
+**gemini-live-2.5-flash-native-audio**: "it's currently 1:56 p.m. in Tokyo Japan"
 
-**gemini-3.8-live**: "the current time in Tokyo Japan is 9 a.m."
+**gemini-3.8-live**: "the current time in Tokyo Japan is 1:56 p.m."
 
 ## Test Methodology
 
@@ -117,7 +123,7 @@
 - Transcribes response using Google Cloud Speech-to-Text for validation
 
 ## Environment Information
-- **ADK Version**: 2.16.1
+- **ADK Version**: 2.17.0
 - **Python Dependencies**: google-adk, google-cloud-speech, pyaudio, pydub, python-dotenv (managed with uv)
 - **Audio Configuration**: Input 16kHz, Output 24kHz, PCM, Mono
 - **SSL Configuration**: Automatically configured using certifi
