@@ -1,9 +1,9 @@
 # ADK Bidirectional Streaming Test Report
 
 ## Test Summary
-- **Test Date**: 2026-12-17 04:56:29
+- **Test Date**: 2026-12-18 04:17:03
 - **Test Type**: COMBINED (Text + Voice)
-- **Google ADK Version**: 2.17.0
+- **Google ADK Version**: 2.17.1
 - **Total Tests**: 16
 - **Passed Tests**: 16
 - **Failed Tests**: 0
@@ -70,23 +70,23 @@
 
 ### Google AI Studio
 
-**gemini-2.5-flash-native-audio-preview-09-2025**: "the current time in Tokyo Japan is 1:54 p.m."
+**gemini-2.5-flash-native-audio-preview-09-2025**: "the current time in Tokyo Japan is 1:14 p.m."
 
-**gemini-2.5-flash-native-audio-preview-12-2025**: "the current time in Tokyo Japan is 1:54 p.m. Asia SL Tokyo time zone"
+**gemini-2.5-flash-native-audio-preview-12-2025**: "the current time in Tokyo Japan is 1:15 p.m. on Friday December 18th 2026"
 
-**gemini-3.1-flash-live-preview**: "the current time in Tokyo Japan is 9:24 a.m. is there anything else I can help you with"
+**gemini-3.1-flash-live-preview**: "the current time in Tokyo Japan is 9:00 a.m. on Friday December 18th 2026 Tokyo follows Japan Standard Time and does not observe Daylight Saving Time"
 
-**gemini-3.8-live**: "it's currently 1:55 p.m. in Tokyo Japan"
+**gemini-3.8-live**: "the current time in Tokyo Japan is 1:15 p.m."
 
-**gemini-3.8-live-extended-thinking**: "the current time in Tokyo Japan is 1:55 p.m."
+**gemini-3.8-live-extended-thinking**: "the current time in Tokyo Japan is 1:15 p.m. on Friday December 18th 2026"
 
-**gemini-4-live**: "based on the current time in UTC the time in Tokyo Japan is 1:55 p.m."
+**gemini-4-live**: "the current time in Tokyo Japan is 1 1600 p.m. on Friday December 18th 2026"
 
 ### Gemini Enterprise
 
-**gemini-live-2.5-flash-native-audio**: "it's currently 1:56 p.m. in Tokyo Japan"
+**gemini-live-2.5-flash-native-audio**: "it's currently 1:16 p.m. in Tokyo Japan"
 
-**gemini-3.8-live**: "the current time in Tokyo Japan is 1:56 p.m."
+**gemini-3.8-live**: "the current time in Tokyo Japan is 1 16 p.m."
 
 ## Test Methodology
 
@@ -123,7 +123,7 @@
 - Transcribes response using Google Cloud Speech-to-Text for validation
 
 ## Environment Information
-- **ADK Version**: 2.17.0
+- **ADK Version**: 2.17.1
 - **Python Dependencies**: google-adk, google-cloud-speech, pyaudio, pydub, python-dotenv (managed with uv)
 - **Audio Configuration**: Input 16kHz, Output 24kHz, PCM, Mono
 - **SSL Configuration**: Automatically configured using certifi
